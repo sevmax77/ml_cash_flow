@@ -1,0 +1,95 @@
+[
+  {
+    "label": "healthy_established",
+    "business_id": "biz_025",
+    "industry": "professional_services",
+    "business_age_days": 729,
+    "current_balance": 490975.26,
+    "forecast": {
+      "h7": {
+        "q10": 483869.14,
+        "q50": 492299.77,
+        "q90": 496893.54
+      },
+      "h28": {
+        "q10": 499748.76,
+        "q50": 514060.47,
+        "q90": 520759.23
+      },
+      "h91": {
+        "q10": 536137.23,
+        "q50": 561763.87,
+        "q90": 580415.35
+      }
+    },
+    "tip": {
+      "severity": "healthy",
+      "headline": "Cash flow looks healthy",
+      "explanation": "Your projected balance stays comfortably positive across our forecast horizon.",
+      "action": "No action needed right now - keep an eye on any upcoming large payments.",
+      "is_early_estimate": false
+    }
+  },
+  {
+    "label": "at_risk",
+    "business_id": "biz_051",
+    "industry": "trades_construction",
+    "business_age_days": 729,
+    "current_balance": -84421.46,
+    "forecast": {
+      "h7": {
+        "q10": -91943.33,
+        "q50": -89933.28,
+        "q90": -87230.32
+      },
+      "h28": {
+        "q10": -100816.28,
+        "q50": -96703.12,
+        "q90": -93367.91
+      },
+      "h91": {
+        "q10": -146512.51,
+        "q50": -125778.4,
+        "q90": -97191.88
+      }
+    },
+    "tip": {
+      "severity": "at_risk",
+      "headline": "Possible cash shortfall within 4 weeks",
+      "explanation": "In a cautious (~10%-likelihood) scenario your balance could turn negative within about 4 weeks, based on your recent cash-flow trend.",
+      "action": "Consider following up on outstanding invoices or delaying non-essential purchases.",
+      "is_early_estimate": false
+    }
+  },
+  {
+    "label": "cold_start",
+    "business_id": "biz_000",
+    "industry": "retail",
+    "business_age_days": 74,
+    "current_balance": 122.15,
+    "forecast": {
+      "h7": {
+        "q10": -6393.22,
+        "q50": -3904.03,
+        "q90": -1068.69
+      },
+      "h28": {
+        "q10": -9186.03,
+        "q50": -3588.89,
+        "q90": 1576.27
+      },
+      "h91": {
+        "q10": -24265.43,
+        "q50": -2683.94,
+        "q90": 18510.46
+      }
+    },
+    "tip": {
+      "severity": "at_risk",
+      "headline": "Possible cash shortfall within 4 weeks",
+      "explanation": "In a cautious (~10%-likelihood) scenario your balance could turn negative within about 4 weeks, based on your recent cash-flow trend.",
+      "action": "Consider following up on outstanding invoices or delaying non-essential purchases.",
+      "is_early_estimate": true
+    }
+  }
+]

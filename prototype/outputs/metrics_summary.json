@@ -1,0 +1,202 @@
+{
+  "horizons": {
+    "7": {
+      "n_train": 23939,
+      "n_cal": 5525,
+      "n_test": 7366,
+      "conformal_margin": 645.1507066043833,
+      "lightgbm_quantile": {
+        "n_obs": 7366,
+        "wape_q50": 0.018500994173120185,
+        "pinball_q10": 719.8777347983104,
+        "pinball_q50": 1359.2596611851627,
+        "pinball_q90": 614.2445173578163,
+        "coverage_80pct_interval": 0.7525115395058376
+      },
+      "seasonal_naive_wape_q50": 0.04491609355671604,
+      "shortfall_alert_metrics": {
+        "precision": 0.9800711743772242,
+        "recall": 0.9832202784719742,
+        "tp": 2754,
+        "fp": 56,
+        "fn": 47,
+        "tn": 4509,
+        "base_rate_actual_risk": 0.3802606570730383
+      },
+      "top_features": [
+        {
+          "feature": "net_cashflow_roll_mean_7",
+          "gain": 35164.18556916714,
+          "gain_pct": 27.19630646226232
+        },
+        {
+          "feature": "dom",
+          "gain": 30388.251951873302,
+          "gain_pct": 23.502555215162968
+        },
+        {
+          "feature": "net_cashflow_roll_std_7",
+          "gain": 10866.0626065135,
+          "gain_pct": 8.403913353932097
+        },
+        {
+          "feature": "net_cashflow_roll_std_90",
+          "gain": 6658.246376633644,
+          "gain_pct": 5.14954935054579
+        },
+        {
+          "feature": "balance",
+          "gain": 6534.645041227341,
+          "gain_pct": 5.053954934168857
+        },
+        {
+          "feature": "net_cashflow_roll_std_28",
+          "gain": 4887.120689034462,
+          "gain_pct": 3.779744357099064
+        },
+        {
+          "feature": "net_cashflow_roll_mean_90",
+          "gain": 4829.633241653442,
+          "gain_pct": 3.7352830334141425
+        },
+        {
+          "feature": "net_cashflow_roll_mean_28",
+          "gain": 4394.188866972923,
+          "gain_pct": 3.39850632525505
+        }
+      ]
+    },
+    "28": {
+      "n_train": 23120,
+      "n_cal": 5336,
+      "n_test": 7114,
+      "conformal_margin": 3271.9878796463463,
+      "lightgbm_quantile": {
+        "n_obs": 7114,
+        "wape_q50": 0.03848456244357277,
+        "pinball_q10": 1710.9987356582778,
+        "pinball_q50": 2907.5365950617806,
+        "pinball_q90": 1346.174434027593,
+        "coverage_80pct_interval": 0.8210570705650829
+      },
+      "seasonal_naive_wape_q50": 0.05069028037957473,
+      "shortfall_alert_metrics": {
+        "precision": 0.9393228293664097,
+        "recall": 0.991858407079646,
+        "tp": 2802,
+        "fp": 181,
+        "fn": 23,
+        "tn": 4108,
+        "base_rate_actual_risk": 0.39710430137756536
+      },
+      "top_features": [
+        {
+          "feature": "net_cashflow_roll_mean_90",
+          "gain": 17503.91595673561,
+          "gain_pct": 17.551427114344524
+        },
+        {
+          "feature": "balance",
+          "gain": 14134.099040746689,
+          "gain_pct": 14.172463450678999
+        },
+        {
+          "feature": "business_age_days",
+          "gain": 10159.712247610092,
+          "gain_pct": 10.18728891622816
+        },
+        {
+          "feature": "dom",
+          "gain": 8643.138212144375,
+          "gain_pct": 8.6665984197258
+        },
+        {
+          "feature": "net_cashflow_roll_std_90",
+          "gain": 6294.053280234337,
+          "gain_pct": 6.311137329205735
+        },
+        {
+          "feature": "net_cashflow_roll_mean_28",
+          "gain": 5487.979119420052,
+          "gain_pct": 5.502875228470258
+        },
+        {
+          "feature": "month",
+          "gain": 5076.740772247314,
+          "gain_pct": 5.090520650508043
+        },
+        {
+          "feature": "outflow_roll_mean_90",
+          "gain": 4927.219688177109,
+          "gain_pct": 4.9405937189801215
+        }
+      ]
+    },
+    "91": {
+      "n_train": 20767,
+      "n_cal": 4793,
+      "n_test": 6390,
+      "conformal_margin": 15471.125968781651,
+      "lightgbm_quantile": {
+        "n_obs": 6390,
+        "wape_q50": 0.09495251728592824,
+        "pinball_q10": 4773.551458917985,
+        "pinball_q50": 7699.201675384121,
+        "pinball_q90": 4115.408366278359,
+        "coverage_80pct_interval": 0.8208137715179968
+      },
+      "seasonal_naive_wape_q50": 0.12406899081945455,
+      "shortfall_alert_metrics": {
+        "precision": 0.9125662376987131,
+        "recall": 0.9966928482844151,
+        "tp": 2411,
+        "fp": 231,
+        "fn": 8,
+        "tn": 3740,
+        "base_rate_actual_risk": 0.3785602503912363
+      },
+      "top_features": [
+        {
+          "feature": "balance",
+          "gain": 31490.48224556446,
+          "gain_pct": 23.59615833595104
+        },
+        {
+          "feature": "net_cashflow_roll_std_90",
+          "gain": 16580.21694123745,
+          "gain_pct": 12.423735563622962
+        },
+        {
+          "feature": "business_age_days",
+          "gain": 15735.855035185814,
+          "gain_pct": 11.791046071201928
+        },
+        {
+          "feature": "outflow_roll_mean_90",
+          "gain": 13039.713929653168,
+          "gain_pct": 9.770798431736981
+        },
+        {
+          "feature": "net_cashflow_roll_mean_90",
+          "gain": 12381.4960770607,
+          "gain_pct": 9.277588688291111
+        },
+        {
+          "feature": "industry",
+          "gain": 11680.52323961258,
+          "gain_pct": 8.752342173085506
+        },
+        {
+          "feature": "net_cashflow_roll_std_28",
+          "gain": 6567.7361443042755,
+          "gain_pct": 4.921275601982271
+        },
+        {
+          "feature": "month",
+          "gain": 5909.412327885628,
+          "gain_pct": 4.427986458697399
+        }
+      ]
+    }
+  }
+}
